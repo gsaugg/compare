@@ -1,19 +1,25 @@
 {
-  "lastUpdated": "2026-11-30T04:50:10.269386+00:00",
-  "duration": 536.0,
+  "lastUpdated": "2026-11-30T16:30:15.462035+00:00",
+  "duration": 740.56,
   "stores": [
     {
       "name": "Command Elite Hobbies",
       "url": "https://www.commandelitehobbies.com",
       "platform": "shopify",
-      "fetched": 7033,
-      "filtered": 5511,
+      "fetched": 7025,
+      "filtered": 5503,
       "final": 2392,
       "inStock": 1410,
       "outOfStock": 982,
       "error": null,
-      "duration": 100.75,
+      "duration": 101.05,
       "filteredProducts": [
+        {
+          "title": "Pokemon TCG - Great Ball Gift Set: Pikachu Legendary Celebration - Simplified Chinese Version",
+          "reason": "title",
+          "keyword": "pokemon",
+          "filterCategory": "trading_cards"
+        },
         {
           "title": "Pokemon Iono and Bellibolt Playmat",
           "reason": "title",
@@ -225,24 +231,6 @@
           "filterCategory": "trading_cards"
         },
         {
-          "title": "X-Men - Magneto Bitty Pop! 4PK",
-          "reason": "title",
-          "keyword": "bitty pop",
-          "filterCategory": "collectibles"
-        },
-        {
-          "title": "X-Men - Jean Grey Bitty Pop! 4PK",
-          "reason": "title",
-          "keyword": "bitty pop",
-          "filterCategory": "collectibles"
-        },
-        {
-          "title": "X-Men - Gambit Bitty Pop! 4PK",
-          "reason": "title",
-          "keyword": "bitty pop",
-          "filterCategory": "collectibles"
-        },
-        {
           "title": "WWE - Otis Money in the Bank Pop!",
           "reason": "category",
           "keyword": "pop",
@@ -375,24 +363,6 @@
           "filterCategory": "collectibles"
         },
         {
-          "title": "Naruto - Team 2 Bitty Pop! 4PK",
-          "reason": "title",
-          "keyword": "bitty pop",
-          "filterCategory": "collectibles"
-        },
-        {
-          "title": "Naruto - Naruto Bitty Pop! 4PK",
-          "reason": "title",
-          "keyword": "bitty pop",
-          "filterCategory": "collectibles"
-        },
-        {
-          "title": "Monopoly - Yellowstone Edition",
-          "reason": "title",
-          "keyword": "monopoly",
-          "filterCategory": "puzzles_games"
-        },
-        {
           "title": "Monopoly - Squishmallows Edition",
           "reason": "title",
           "keyword": "monopoly",
@@ -447,12 +417,6 @@
           "filterCategory": "collectibles"
         },
         {
-          "title": "Little Mermaid (1989) - Ursula Figural PVC Bank",
-          "reason": "category",
-          "keyword": "collectible",
-          "filterCategory": "trading_cards_games"
-        },
-        {
           "title": "KPop Demon Hunters - Zoey Bitty Pop! Stage",
           "reason": "title",
           "keyword": "bitty pop",
@@ -473,20 +437,14 @@
         {
           "title": "KPop Demon Hunters - Derpy Figural Bank",
           "reason": "category",
-          "keyword": "collectible",
-          "filterCategory": "trading_cards_games"
+          "keyword": "money box",
+          "filterCategory": "misc"
         },
         {
           "title": "KPop Demon Hunters - Bitty Pop! Blind Bag ASST (24ct)",
           "reason": "title",
           "keyword": "bitty pop",
           "filterCategory": "collectibles"
-        },
-        {
-          "title": "Jurassic Park - Dinosaur Egg Figural Bank",
-          "reason": "category",
-          "keyword": "collectible",
-          "filterCategory": "trading_cards_games"
         },
         {
           "title": "Jujutsu Kaisen - Ryomen Sukuna Pop!",
@@ -580,18 +538,6 @@
         },
         {
           "title": "Demon Slayer - Mitsuri (Attack) Pop!",
-          "reason": "category",
-          "keyword": "collectible",
-          "filterCategory": "trading_cards_games"
-        },
-        {
-          "title": "Demon Slayer - Inosuke (Kimono) Pop!",
-          "reason": "category",
-          "keyword": "collectible",
-          "filterCategory": "trading_cards_games"
-        },
-        {
-          "title": "Demon Slayer - Hotaru Haganezuka Pop! RS",
           "reason": "category",
           "keyword": "collectible",
           "filterCategory": "trading_cards_games"
@@ -29601,6 +29547,12 @@
           "filterCategory": "rc_parts_and_brands"
         },
         {
+          "title": "Team Magic E4 Steel Drive Shaft (2 pcs)",
+          "reason": "title",
+          "keyword": "team magic",
+          "filterCategory": "rc_parts_and_brands"
+        },
+        {
           "title": "Team Magic - E4D Mf 1/10 Drift Car Toyota 86 RTR",
           "reason": "title",
           "keyword": "team magic",
@@ -33083,159 +33035,159 @@
       ],
       "logs": [
         {
-          "time": "04:41:14",
+          "time": "16:17:54",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:41:14",
+          "time": "16:17:55",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "04:41:18",
+          "time": "16:17:58",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "04:41:21",
+          "time": "16:18:02",
           "level": "INFO",
           "message": "Page 3: 250 products"
         },
         {
-          "time": "04:41:25",
+          "time": "16:18:06",
           "level": "INFO",
           "message": "Page 4: 250 products"
         },
         {
-          "time": "04:41:28",
+          "time": "16:18:09",
           "level": "INFO",
           "message": "Page 5: 250 products"
         },
         {
-          "time": "04:41:32",
+          "time": "16:18:13",
           "level": "INFO",
           "message": "Page 6: 250 products"
         },
         {
-          "time": "04:41:35",
+          "time": "16:18:16",
           "level": "INFO",
           "message": "Page 7: 250 products"
         },
         {
-          "time": "04:41:39",
+          "time": "16:18:19",
           "level": "INFO",
           "message": "Page 8: 250 products"
         },
         {
-          "time": "04:41:42",
+          "time": "16:18:23",
           "level": "INFO",
           "message": "Page 9: 250 products"
         },
         {
-          "time": "04:41:46",
+          "time": "16:18:26",
           "level": "INFO",
           "message": "Page 10: 250 products"
         },
         {
-          "time": "04:41:49",
+          "time": "16:18:30",
           "level": "INFO",
           "message": "Page 11: 250 products"
         },
         {
-          "time": "04:41:53",
+          "time": "16:18:33",
           "level": "INFO",
           "message": "Page 12: 250 products"
         },
         {
-          "time": "04:41:56",
+          "time": "16:18:37",
           "level": "INFO",
           "message": "Page 13: 250 products"
         },
         {
-          "time": "04:42:00",
+          "time": "16:18:40",
           "level": "INFO",
           "message": "Page 14: 250 products"
         },
         {
-          "time": "04:42:03",
+          "time": "16:18:44",
           "level": "INFO",
           "message": "Page 15: 250 products"
         },
         {
-          "time": "04:42:07",
+          "time": "16:18:47",
           "level": "INFO",
           "message": "Page 16: 250 products"
         },
         {
-          "time": "04:42:10",
+          "time": "16:18:51",
           "level": "INFO",
           "message": "Page 17: 250 products"
         },
         {
-          "time": "04:42:14",
+          "time": "16:18:54",
           "level": "INFO",
           "message": "Page 18: 250 products"
         },
         {
-          "time": "04:42:17",
+          "time": "16:18:58",
           "level": "INFO",
           "message": "Page 19: 250 products"
         },
         {
-          "time": "04:42:20",
+          "time": "16:19:01",
           "level": "INFO",
           "message": "Page 20: 250 products"
         },
         {
-          "time": "04:42:24",
+          "time": "16:19:05",
           "level": "INFO",
           "message": "Page 21: 250 products"
         },
         {
-          "time": "04:42:28",
+          "time": "16:19:08",
           "level": "INFO",
           "message": "Page 22: 250 products"
         },
         {
-          "time": "04:42:31",
+          "time": "16:19:12",
           "level": "INFO",
           "message": "Page 23: 250 products"
         },
         {
-          "time": "04:42:35",
+          "time": "16:19:15",
           "level": "INFO",
           "message": "Page 24: 250 products"
         },
         {
-          "time": "04:42:38",
+          "time": "16:19:19",
           "level": "INFO",
           "message": "Page 25: 250 products"
         },
         {
-          "time": "04:42:41",
+          "time": "16:19:22",
           "level": "INFO",
           "message": "Page 26: 250 products"
         },
         {
-          "time": "04:42:45",
+          "time": "16:19:26",
           "level": "INFO",
           "message": "Page 27: 250 products"
         },
         {
-          "time": "04:42:48",
+          "time": "16:19:29",
           "level": "INFO",
           "message": "Page 28: 250 products"
         },
         {
-          "time": "04:42:51",
+          "time": "16:19:32",
           "level": "INFO",
-          "message": "Page 29: 33 products"
+          "message": "Page 29: 25 products"
         },
         {
-          "time": "04:42:55",
+          "time": "16:19:35",
           "level": "INFO",
-          "message": "Done: 7033 products fetched"
+          "message": "Done: 7025 products fetched"
         }
       ]
     },
@@ -33249,7 +33201,7 @@
       "inStock": 1121,
       "outOfStock": 430,
       "error": null,
-      "duration": 13.6,
+      "duration": 13.89,
       "filteredProducts": [
         {
           "title": "Fidget Anti-Anxiety Karambit Toy",
@@ -33302,32 +33254,32 @@
       ],
       "logs": [
         {
-          "time": "04:42:55",
+          "time": "16:19:36",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:42:56",
+          "time": "16:19:37",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "04:42:59",
+          "time": "16:19:40",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "04:43:03",
+          "time": "16:19:44",
           "level": "INFO",
           "message": "Page 3: 250 products"
         },
         {
-          "time": "04:43:06",
+          "time": "16:19:47",
           "level": "INFO",
           "message": "Page 4: 67 products"
         },
         {
-          "time": "04:43:09",
+          "time": "16:19:50",
           "level": "INFO",
           "message": "Done: 817 products fetched"
         }
@@ -33340,10 +33292,10 @@
       "fetched": 1228,
       "filtered": 101,
       "final": 1369,
-      "inStock": 1009,
-      "outOfStock": 360,
+      "inStock": 1006,
+      "outOfStock": 363,
       "error": null,
-      "duration": 17.71,
+      "duration": 17.86,
       "filteredProducts": [
         {
           "title": "Ex Demo - Baseball Bat Flashlight",
@@ -33954,37 +33906,37 @@
       ],
       "logs": [
         {
-          "time": "04:43:09",
+          "time": "16:19:50",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:43:10",
+          "time": "16:19:51",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "04:43:13",
+          "time": "16:19:55",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "04:43:17",
+          "time": "16:19:58",
           "level": "INFO",
           "message": "Page 3: 250 products"
         },
         {
-          "time": "04:43:20",
+          "time": "16:20:02",
           "level": "INFO",
           "message": "Page 4: 250 products"
         },
         {
-          "time": "04:43:24",
+          "time": "16:20:05",
           "level": "INFO",
           "message": "Page 5: 228 products"
         },
         {
-          "time": "04:43:27",
+          "time": "16:20:08",
           "level": "INFO",
           "message": "Done: 1228 products fetched"
         }
@@ -33997,10 +33949,10 @@
       "fetched": 1000,
       "filtered": 11,
       "final": 1318,
-      "inStock": 807,
-      "outOfStock": 511,
+      "inStock": 806,
+      "outOfStock": 512,
       "error": null,
-      "duration": 15.14,
+      "duration": 15.16,
       "filteredProducts": [
         {
           "title": "OPTAC Gel Ball Sorter Set Gen5 (Fit Coca Cola and Pepsi Bottle)",
@@ -34065,32 +34017,32 @@
       ],
       "logs": [
         {
-          "time": "04:43:27",
+          "time": "16:20:09",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:43:28",
+          "time": "16:20:10",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "04:43:32",
+          "time": "16:20:13",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "04:43:36",
+          "time": "16:20:17",
           "level": "INFO",
           "message": "Page 3: 250 products"
         },
         {
-          "time": "04:43:39",
+          "time": "16:20:20",
           "level": "INFO",
           "message": "Page 4: 250 products"
         },
         {
-          "time": "04:43:42",
+          "time": "16:20:24",
           "level": "INFO",
           "message": "Done: 1000 products fetched"
         }
@@ -34103,10 +34055,10 @@
       "fetched": 364,
       "filtered": 4,
       "final": 508,
-      "inStock": 442,
-      "outOfStock": 66,
+      "inStock": 440,
+      "outOfStock": 68,
       "error": null,
-      "duration": 6.92,
+      "duration": 7.02,
       "filteredProducts": [
         {
           "title": "E&L \u00d7 Jianshe QBZ191 Building Block Display Model \u2013 Mecha Colour \u2013 1317+ Pieces",
@@ -34135,22 +34087,22 @@
       ],
       "logs": [
         {
-          "time": "04:43:43",
+          "time": "16:20:24",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:43:43",
+          "time": "16:20:25",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "04:43:46",
+          "time": "16:20:28",
           "level": "INFO",
           "message": "Page 2: 114 products"
         },
         {
-          "time": "04:43:50",
+          "time": "16:20:31",
           "level": "INFO",
           "message": "Done: 364 products fetched"
         }
@@ -34166,46 +34118,46 @@
       "inStock": 0,
       "outOfStock": 0,
       "error": "404 Client Error: Not Found for url: https://armouredheaven.com.au/products.json?limit=250&page=1",
-      "duration": 30.65,
+      "duration": 30.16,
       "filteredProducts": [],
       "logs": [
         {
-          "time": "04:43:50",
+          "time": "16:20:31",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:43:51",
+          "time": "16:20:32",
           "level": "WARNING",
           "message": "Page 1 failed (attempt 1), retrying in 5s..."
         },
         {
-          "time": "04:43:56",
+          "time": "16:20:38",
           "level": "WARNING",
           "message": "Page 1 failed (attempt 2), retrying in 5s..."
         },
         {
-          "time": "04:44:03",
+          "time": "16:20:44",
           "level": "WARNING",
           "message": "Page 1 failed (attempt 3), retrying in 5s..."
         },
         {
-          "time": "04:44:09",
+          "time": "16:20:50",
           "level": "WARNING",
           "message": "Page 1 failed (attempt 4), retrying in 5s..."
         },
         {
-          "time": "04:44:15",
+          "time": "16:20:55",
           "level": "WARNING",
           "message": "Page 1 failed (attempt 5), retrying in 5s..."
         },
         {
-          "time": "04:44:20",
+          "time": "16:21:01",
           "level": "ERROR",
           "message": "Page 1 failed after 6 attempts: 404 Client Error: Not Found for url: https://armouredheaven.com.au/products.json?limit=250&page=1"
         },
         {
-          "time": "04:44:20",
+          "time": "16:21:01",
           "level": "INFO",
           "message": "Done: 0 products fetched"
         }
@@ -34221,7 +34173,7 @@
       "inStock": 570,
       "outOfStock": 28,
       "error": null,
-      "duration": 11.55,
+      "duration": 11.72,
       "filteredProducts": [
         {
           "title": "Tactical Shirt - Long Sleeve SWAT Military Combat Style - Tan and CP Camouflage",
@@ -34700,27 +34652,27 @@
       ],
       "logs": [
         {
-          "time": "04:44:20",
+          "time": "16:21:01",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:44:21",
+          "time": "16:21:02",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "04:44:25",
+          "time": "16:21:06",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "04:44:29",
+          "time": "16:21:10",
           "level": "INFO",
           "message": "Page 3: 85 products"
         },
         {
-          "time": "04:44:32",
+          "time": "16:21:13",
           "level": "INFO",
           "message": "Done: 585 products fetched"
         }
@@ -34736,7 +34688,7 @@
       "inStock": 434,
       "outOfStock": 266,
       "error": null,
-      "duration": 11.96,
+      "duration": 11.45,
       "filteredProducts": [
         {
           "title": "Water Bottle & Holder w/belt attachment",
@@ -34873,27 +34825,27 @@
       ],
       "logs": [
         {
-          "time": "04:44:32",
+          "time": "16:21:13",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:44:33",
+          "time": "16:21:14",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "04:44:37",
+          "time": "16:21:18",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "04:44:41",
+          "time": "16:21:22",
           "level": "INFO",
           "message": "Page 3: 164 products"
         },
         {
-          "time": "04:44:44",
+          "time": "16:21:25",
           "level": "INFO",
           "message": "Done: 664 products fetched"
         }
@@ -34906,10 +34858,10 @@
       "fetched": 800,
       "filtered": 12,
       "final": 1189,
-      "inStock": 438,
-      "outOfStock": 751,
+      "inStock": 437,
+      "outOfStock": 752,
       "error": null,
-      "duration": 14.84,
+      "duration": 15.36,
       "filteredProducts": [
         {
           "title": "Whoop Ass Velcro PVC Patch - Gel Blaster Parts & Accessories For Sale",
@@ -34986,32 +34938,32 @@
       ],
       "logs": [
         {
-          "time": "04:44:44",
+          "time": "16:21:25",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:44:45",
+          "time": "16:21:26",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "04:44:49",
+          "time": "16:21:30",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "04:44:53",
+          "time": "16:21:34",
           "level": "INFO",
           "message": "Page 3: 250 products"
         },
         {
-          "time": "04:44:56",
+          "time": "16:21:37",
           "level": "INFO",
           "message": "Page 4: 50 products"
         },
         {
-          "time": "04:44:59",
+          "time": "16:21:40",
           "level": "INFO",
           "message": "Done: 800 products fetched"
         }
@@ -35027,7 +34979,7 @@
       "inStock": 346,
       "outOfStock": 567,
       "error": null,
-      "duration": 10.65,
+      "duration": 10.94,
       "filteredProducts": [
         {
           "title": "NSL Nations Cup 2025 Trading Card Booster",
@@ -35122,27 +35074,27 @@
       ],
       "logs": [
         {
-          "time": "04:44:59",
+          "time": "16:21:41",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:45:00",
+          "time": "16:21:41",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "04:45:04",
+          "time": "16:21:45",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "04:45:07",
+          "time": "16:21:48",
           "level": "INFO",
           "message": "Page 3: 60 products"
         },
         {
-          "time": "04:45:10",
+          "time": "16:21:52",
           "level": "INFO",
           "message": "Done: 560 products fetched"
         }
@@ -35158,7 +35110,7 @@
       "inStock": 311,
       "outOfStock": 90,
       "error": null,
-      "duration": 23.21,
+      "duration": 23.77,
       "filteredProducts": [
         {
           "title": "Patch - Urban Gelball",
@@ -35403,47 +35355,47 @@
       ],
       "logs": [
         {
-          "time": "04:45:10",
+          "time": "16:21:52",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:45:11",
+          "time": "16:21:52",
           "level": "INFO",
           "message": "Offset 0: 92 products"
         },
         {
-          "time": "04:45:14",
+          "time": "16:21:56",
           "level": "INFO",
           "message": "Offset 20: 72 products"
         },
         {
-          "time": "04:45:17",
+          "time": "16:21:59",
           "level": "INFO",
           "message": "Offset 40: 63 products"
         },
         {
-          "time": "04:45:21",
+          "time": "16:22:02",
           "level": "INFO",
           "message": "Offset 60: 57 products"
         },
         {
-          "time": "04:45:24",
+          "time": "16:22:06",
           "level": "INFO",
           "message": "Offset 80: 44 products"
         },
         {
-          "time": "04:45:27",
+          "time": "16:22:09",
           "level": "INFO",
           "message": "Offset 100: 26 products"
         },
         {
-          "time": "04:45:30",
+          "time": "16:22:12",
           "level": "INFO",
           "message": "Offset 120: 7 products"
         },
         {
-          "time": "04:45:33",
+          "time": "16:22:15",
           "level": "INFO",
           "message": "Done: 361 products fetched"
         }
@@ -35459,7 +35411,7 @@
       "inStock": 299,
       "outOfStock": 579,
       "error": null,
-      "duration": 29.12,
+      "duration": 28.53,
       "simple": 667,
       "variable": 104,
       "variations": 238,
@@ -35623,82 +35575,82 @@
       ],
       "logs": [
         {
-          "time": "04:45:10",
+          "time": "16:21:52",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:45:12",
+          "time": "16:21:53",
           "level": "INFO",
           "message": "Page 1: 100 products"
         },
         {
-          "time": "04:45:16",
+          "time": "16:21:57",
           "level": "INFO",
           "message": "Page 2: 100 products"
         },
         {
-          "time": "04:45:20",
+          "time": "16:22:01",
           "level": "INFO",
           "message": "Page 3: 100 products"
         },
         {
-          "time": "04:45:24",
+          "time": "16:22:05",
           "level": "INFO",
           "message": "Page 4: 100 products"
         },
         {
-          "time": "04:45:28",
+          "time": "16:22:09",
           "level": "INFO",
           "message": "Page 5: 100 products"
         },
         {
-          "time": "04:45:32",
+          "time": "16:22:13",
           "level": "INFO",
           "message": "Page 6: 100 products"
         },
         {
-          "time": "04:45:36",
+          "time": "16:22:17",
           "level": "INFO",
           "message": "Page 7: 100 products"
         },
         {
-          "time": "04:45:39",
+          "time": "16:22:20",
           "level": "INFO",
           "message": "Page 8: 71 products"
         },
         {
-          "time": "04:45:39",
+          "time": "16:22:20",
           "level": "INFO",
           "message": "Done: 771 products fetched"
         },
         {
-          "time": "04:45:39",
+          "time": "16:22:20",
           "level": "INFO",
           "message": "Found 104 variable products, fetching variations..."
         },
         {
-          "time": "04:45:40",
+          "time": "16:22:21",
           "level": "INFO",
           "message": "Variations page 1: 100 items"
         },
         {
-          "time": "04:45:44",
+          "time": "16:22:25",
           "level": "INFO",
           "message": "Variations page 2: 100 items"
         },
         {
-          "time": "04:45:48",
+          "time": "16:22:28",
           "level": "INFO",
           "message": "Variations page 3: 38 items"
         },
         {
-          "time": "04:45:48",
+          "time": "16:22:28",
           "level": "INFO",
           "message": "Fetched 238 variations, enriched 238"
         },
         {
-          "time": "04:45:48",
+          "time": "16:22:28",
           "level": "INFO",
           "message": "Total: 667 simple + 238 variations = 905"
         }
@@ -35714,7 +35666,7 @@
       "inStock": 1282,
       "outOfStock": 88,
       "error": null,
-      "duration": 66.63,
+      "duration": 65.04,
       "simple": 884,
       "variable": 134,
       "variations": 501,
@@ -35776,112 +35728,112 @@
       ],
       "logs": [
         {
-          "time": "04:45:10",
+          "time": "16:21:52",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:45:15",
+          "time": "16:21:57",
           "level": "INFO",
           "message": "Page 1: 100 products"
         },
         {
-          "time": "04:45:21",
+          "time": "16:22:03",
           "level": "INFO",
           "message": "Page 2: 100 products"
         },
         {
-          "time": "04:45:28",
+          "time": "16:22:09",
           "level": "INFO",
           "message": "Page 3: 100 products"
         },
         {
-          "time": "04:45:34",
+          "time": "16:22:15",
           "level": "INFO",
           "message": "Page 4: 100 products"
         },
         {
-          "time": "04:45:41",
+          "time": "16:22:21",
           "level": "INFO",
           "message": "Page 5: 100 products"
         },
         {
-          "time": "04:45:47",
+          "time": "16:22:28",
           "level": "INFO",
           "message": "Page 6: 100 products"
         },
         {
-          "time": "04:45:53",
+          "time": "16:22:34",
           "level": "INFO",
           "message": "Page 7: 100 products"
         },
         {
-          "time": "04:45:59",
+          "time": "16:22:40",
           "level": "INFO",
           "message": "Page 8: 100 products"
         },
         {
-          "time": "04:46:06",
+          "time": "16:22:46",
           "level": "INFO",
           "message": "Page 9: 100 products"
         },
         {
-          "time": "04:46:12",
+          "time": "16:22:52",
           "level": "INFO",
           "message": "Page 10: 100 products"
         },
         {
-          "time": "04:46:17",
+          "time": "16:22:57",
           "level": "INFO",
           "message": "Page 11: 18 products"
         },
         {
-          "time": "04:46:17",
+          "time": "16:22:57",
           "level": "INFO",
           "message": "Done: 1018 products fetched"
         },
         {
-          "time": "04:46:17",
+          "time": "16:22:57",
           "level": "INFO",
           "message": "Found 134 variable products, fetching variations..."
         },
         {
-          "time": "04:46:20",
+          "time": "16:22:59",
           "level": "INFO",
           "message": "Variations page 1: 100 items"
         },
         {
-          "time": "04:46:26",
+          "time": "16:23:06",
           "level": "INFO",
           "message": "Variations page 2: 100 items"
         },
         {
-          "time": "04:46:32",
+          "time": "16:23:12",
           "level": "INFO",
           "message": "Variations page 3: 100 items"
         },
         {
-          "time": "04:46:38",
+          "time": "16:23:17",
           "level": "INFO",
           "message": "Variations page 4: 100 items"
         },
         {
-          "time": "04:46:44",
+          "time": "16:23:23",
           "level": "INFO",
           "message": "Variations page 5: 100 items"
         },
         {
-          "time": "04:46:48",
+          "time": "16:23:28",
           "level": "INFO",
           "message": "Variations page 6: 1 items"
         },
         {
-          "time": "04:46:48",
+          "time": "16:23:28",
           "level": "INFO",
           "message": "Fetched 501 variations, enriched 501"
         },
         {
-          "time": "04:46:48",
+          "time": "16:23:28",
           "level": "INFO",
           "message": "Total: 884 simple + 501 variations = 1385"
         }
@@ -35897,7 +35849,7 @@
       "inStock": 1119,
       "outOfStock": 313,
       "error": null,
-      "duration": 96.64,
+      "duration": 115.63,
       "simple": 1594,
       "variable": 1,
       "variations": 4,
@@ -36865,112 +36817,112 @@
       ],
       "logs": [
         {
-          "time": "04:45:10",
+          "time": "16:21:52",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:45:15",
+          "time": "16:22:06",
           "level": "INFO",
           "message": "Page 1: 100 products"
         },
         {
-          "time": "04:45:21",
+          "time": "16:22:13",
           "level": "INFO",
           "message": "Page 2: 100 products"
         },
         {
-          "time": "04:45:28",
+          "time": "16:22:22",
           "level": "INFO",
           "message": "Page 3: 100 products"
         },
         {
-          "time": "04:45:35",
+          "time": "16:22:28",
           "level": "INFO",
           "message": "Page 4: 100 products"
         },
         {
-          "time": "04:45:41",
+          "time": "16:22:35",
           "level": "INFO",
           "message": "Page 5: 100 products"
         },
         {
-          "time": "04:45:47",
+          "time": "16:22:42",
           "level": "INFO",
           "message": "Page 6: 100 products"
         },
         {
-          "time": "04:45:53",
+          "time": "16:22:49",
           "level": "INFO",
           "message": "Page 7: 100 products"
         },
         {
-          "time": "04:46:00",
+          "time": "16:22:55",
           "level": "INFO",
           "message": "Page 8: 100 products"
         },
         {
-          "time": "04:46:06",
+          "time": "16:23:03",
           "level": "INFO",
           "message": "Page 9: 100 products"
         },
         {
-          "time": "04:46:12",
+          "time": "16:23:09",
           "level": "INFO",
           "message": "Page 10: 100 products"
         },
         {
-          "time": "04:46:18",
+          "time": "16:23:15",
           "level": "INFO",
           "message": "Page 11: 100 products"
         },
         {
-          "time": "04:46:24",
+          "time": "16:23:22",
           "level": "INFO",
           "message": "Page 12: 100 products"
         },
         {
-          "time": "04:46:30",
+          "time": "16:23:28",
           "level": "INFO",
           "message": "Page 13: 100 products"
         },
         {
-          "time": "04:46:36",
+          "time": "16:23:34",
           "level": "INFO",
           "message": "Page 14: 100 products"
         },
         {
-          "time": "04:46:41",
+          "time": "16:23:41",
           "level": "INFO",
           "message": "Page 15: 100 products"
         },
         {
-          "time": "04:46:47",
+          "time": "16:23:47",
           "level": "INFO",
           "message": "Page 16: 95 products"
         },
         {
-          "time": "04:46:47",
+          "time": "16:23:47",
           "level": "INFO",
           "message": "Done: 1595 products fetched"
         },
         {
-          "time": "04:46:47",
+          "time": "16:23:47",
           "level": "INFO",
           "message": "Found 1 variable products, fetching variations..."
         },
         {
-          "time": "04:46:49",
+          "time": "16:23:49",
           "level": "INFO",
           "message": "Variations page 1: 4 items"
         },
         {
-          "time": "04:46:49",
+          "time": "16:23:49",
           "level": "INFO",
           "message": "Fetched 4 variations, enriched 4"
         },
         {
-          "time": "04:46:49",
+          "time": "16:23:49",
           "level": "INFO",
           "message": "Total: 1594 simple + 4 variations = 1598"
         }
@@ -36983,10 +36935,10 @@
       "fetched": 3041,
       "filtered": 373,
       "final": 3065,
-      "inStock": 1818,
-      "outOfStock": 1247,
+      "inStock": 1819,
+      "outOfStock": 1246,
       "error": null,
-      "duration": 189.51,
+      "duration": 366.79,
       "simple": 2898,
       "variable": 143,
       "variations": 540,
@@ -39232,212 +39184,227 @@
       ],
       "logs": [
         {
-          "time": "04:45:10",
+          "time": "16:21:52",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "04:45:16",
+          "time": "16:22:02",
           "level": "INFO",
           "message": "Page 1: 100 products"
         },
         {
-          "time": "04:45:23",
+          "time": "16:22:14",
           "level": "INFO",
           "message": "Page 2: 100 products"
         },
         {
-          "time": "04:45:30",
+          "time": "16:22:24",
+          "level": "WARNING",
+          "message": "Page 3 failed (attempt 1), retrying in 5s..."
+        },
+        {
+          "time": "16:22:37",
           "level": "INFO",
           "message": "Page 3: 100 products"
         },
         {
-          "time": "04:45:37",
+          "time": "16:22:48",
           "level": "INFO",
           "message": "Page 4: 100 products"
         },
         {
-          "time": "04:45:44",
+          "time": "16:23:00",
           "level": "INFO",
           "message": "Page 5: 100 products"
         },
         {
-          "time": "04:45:51",
+          "time": "16:23:13",
           "level": "INFO",
           "message": "Page 6: 100 products"
         },
         {
-          "time": "04:45:57",
+          "time": "16:23:28",
           "level": "INFO",
           "message": "Page 7: 100 products"
         },
         {
-          "time": "04:46:03",
+          "time": "16:23:39",
           "level": "INFO",
           "message": "Page 8: 100 products"
         },
         {
-          "time": "04:46:10",
+          "time": "16:23:50",
           "level": "INFO",
           "message": "Page 9: 100 products"
         },
         {
-          "time": "04:46:17",
+          "time": "16:24:01",
           "level": "INFO",
           "message": "Page 10: 100 products"
         },
         {
-          "time": "04:46:23",
+          "time": "16:24:10",
           "level": "INFO",
           "message": "Page 11: 100 products"
         },
         {
-          "time": "04:46:30",
+          "time": "16:24:23",
           "level": "INFO",
           "message": "Page 12: 100 products"
         },
         {
-          "time": "04:46:36",
+          "time": "16:24:36",
           "level": "INFO",
           "message": "Page 13: 100 products"
         },
         {
-          "time": "04:46:43",
+          "time": "16:24:44",
           "level": "INFO",
           "message": "Page 14: 100 products"
         },
         {
-          "time": "04:46:48",
+          "time": "16:24:57",
           "level": "INFO",
           "message": "Page 15: 100 products"
         },
         {
-          "time": "04:46:54",
+          "time": "16:25:10",
           "level": "INFO",
           "message": "Page 16: 100 products"
         },
         {
-          "time": "04:47:01",
+          "time": "16:25:21",
           "level": "INFO",
           "message": "Page 17: 100 products"
         },
         {
-          "time": "04:47:07",
+          "time": "16:25:30",
           "level": "INFO",
           "message": "Page 18: 100 products"
         },
         {
-          "time": "04:47:12",
+          "time": "16:25:43",
           "level": "INFO",
           "message": "Page 19: 100 products"
         },
         {
-          "time": "04:47:18",
+          "time": "16:25:52",
           "level": "INFO",
           "message": "Page 20: 100 products"
         },
         {
-          "time": "04:47:24",
+          "time": "16:26:01",
           "level": "INFO",
           "message": "Page 21: 100 products"
         },
         {
-          "time": "04:47:29",
+          "time": "16:26:09",
           "level": "INFO",
           "message": "Page 22: 100 products"
         },
         {
-          "time": "04:47:35",
+          "time": "16:26:18",
           "level": "INFO",
           "message": "Page 23: 100 products"
         },
         {
-          "time": "04:47:40",
+          "time": "16:26:25",
           "level": "INFO",
           "message": "Page 24: 100 products"
         },
         {
-          "time": "04:47:46",
+          "time": "16:26:35",
+          "level": "WARNING",
+          "message": "Page 25 failed (attempt 1), retrying in 5s..."
+        },
+        {
+          "time": "16:26:47",
           "level": "INFO",
           "message": "Page 25: 100 products"
         },
         {
-          "time": "04:47:51",
+          "time": "16:26:58",
           "level": "INFO",
           "message": "Page 26: 100 products"
         },
         {
-          "time": "04:47:57",
+          "time": "16:27:10",
           "level": "INFO",
           "message": "Page 27: 100 products"
         },
         {
-          "time": "04:48:03",
+          "time": "16:27:19",
           "level": "INFO",
           "message": "Page 28: 100 products"
         },
         {
-          "time": "04:48:09",
+          "time": "16:27:28",
           "level": "INFO",
           "message": "Page 29: 100 products"
         },
         {
-          "time": "04:48:14",
+          "time": "16:27:38",
+          "level": "WARNING",
+          "message": "Page 30 failed (attempt 1), retrying in 5s..."
+        },
+        {
+          "time": "16:27:49",
           "level": "INFO",
           "message": "Page 30: 100 products"
         },
         {
-          "time": "04:48:20",
+          "time": "16:27:58",
           "level": "INFO",
           "message": "Page 31: 41 products"
         },
         {
-          "time": "04:48:20",
+          "time": "16:27:58",
           "level": "INFO",
           "message": "Done: 3041 products fetched"
         },
         {
-          "time": "04:48:20",
+          "time": "16:27:58",
           "level": "INFO",
           "message": "Found 143 variable products, fetching variations..."
         },
         {
-          "time": "04:48:23",
+          "time": "16:28:06",
           "level": "INFO",
           "message": "Variations page 1: 100 items"
         },
         {
-          "time": "04:48:28",
+          "time": "16:28:20",
           "level": "INFO",
           "message": "Variations page 2: 100 items"
         },
         {
-          "time": "04:48:34",
+          "time": "16:28:30",
           "level": "INFO",
           "message": "Variations page 3: 100 items"
         },
         {
-          "time": "04:48:40",
+          "time": "16:28:40",
           "level": "INFO",
           "message": "Variations page 4: 100 items"
         },
         {
-          "time": "04:48:45",
+          "time": "16:28:52",
           "level": "INFO",
           "message": "Variations page 5: 100 items"
         },
         {
-          "time": "04:48:51",
+          "time": "16:28:58",
           "level": "INFO",
           "message": "Variations page 6: 40 items"
         },
         {
-          "time": "04:48:51",
+          "time": "16:28:58",
           "level": "INFO",
           "message": "Fetched 540 variations, enriched 536"
         },
         {
-          "time": "04:48:51",
+          "time": "16:28:58",
           "level": "INFO",
           "message": "Total: 2898 simple + 540 variations = 3438"
         }
@@ -39445,19 +39412,19 @@
     }
   ],
   "totals": {
-    "rawProducts": 19837,
+    "rawProducts": 19829,
     "afterFilter": 17684,
     "uniqueItems": 17390,
     "productGroups": 16133,
     "skuMatched": 9433,
     "titleMatched": 6700,
     "multiVendor": 1091,
-    "inStock": 10555,
-    "outOfStock": 5578
+    "inStock": 10547,
+    "outOfStock": 5586
   },
   "tracking": {
-    "new": 3,
-    "changed": 19,
-    "unchanged": 17368
+    "new": 0,
+    "changed": 65,
+    "unchanged": 17325
   }
 }
