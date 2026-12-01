@@ -1,19 +1,31 @@
 {
-  "lastUpdated": "2026-11-30T16:30:15.462035+00:00",
-  "duration": 740.56,
+  "lastUpdated": "2026-12-01T07:36:47.218454+00:00",
+  "duration": 910.15,
   "stores": [
     {
       "name": "Command Elite Hobbies",
       "url": "https://www.commandelitehobbies.com",
       "platform": "shopify",
-      "fetched": 7025,
-      "filtered": 5503,
+      "fetched": 7027,
+      "filtered": 5506,
       "final": 2392,
-      "inStock": 1410,
-      "outOfStock": 982,
+      "inStock": 1403,
+      "outOfStock": 989,
       "error": null,
-      "duration": 101.05,
+      "duration": 99.09,
       "filteredProducts": [
+        {
+          "title": "Atomic Energy - 11.1v Lipo Battery 5000mAh 45c 3s",
+          "reason": "tag",
+          "keyword": "rc car",
+          "filterCategory": "rc_vehicles"
+        },
+        {
+          "title": "Magic the Gathering Star Trek: Beam Me Up Bundle",
+          "reason": "title",
+          "keyword": "magic the gathering",
+          "filterCategory": "trading_cards"
+        },
         {
           "title": "Pokemon TCG - Great Ball Gift Set: Pikachu Legendary Celebration - Simplified Chinese Version",
           "reason": "title",
@@ -31,6 +43,12 @@
           "reason": "title",
           "keyword": "bitty pop",
           "filterCategory": "collectibles"
+        },
+        {
+          "title": "Emotional Support Pals Nugget Squishy",
+          "reason": "category",
+          "keyword": "toy",
+          "filterCategory": "trading_cards_games"
         },
         {
           "title": "My Little Pony Acrylic Stand Friendship Silhouette - Adventure Edition Booster Pack",
@@ -16857,7 +16875,7 @@
           "filterCategory": "puzzles_games"
         },
         {
-          "title": "Pok\u00e9mon TCG: Mega Battle Deck\u2014Mega Diancie / Gengar ex",
+          "title": "Pok\u00e9mon TCG: Mega Battle Deck",
           "reason": "title",
           "keyword": "pok\u00e9mon",
           "filterCategory": "trading_cards"
@@ -33035,159 +33053,159 @@
       ],
       "logs": [
         {
-          "time": "16:17:54",
+          "time": "07:21:37",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:17:55",
+          "time": "07:21:37",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "16:17:58",
+          "time": "07:21:41",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "16:18:02",
+          "time": "07:21:44",
           "level": "INFO",
           "message": "Page 3: 250 products"
         },
         {
-          "time": "16:18:06",
+          "time": "07:21:48",
           "level": "INFO",
           "message": "Page 4: 250 products"
         },
         {
-          "time": "16:18:09",
+          "time": "07:21:51",
           "level": "INFO",
           "message": "Page 5: 250 products"
         },
         {
-          "time": "16:18:13",
+          "time": "07:21:54",
           "level": "INFO",
           "message": "Page 6: 250 products"
         },
         {
-          "time": "16:18:16",
+          "time": "07:21:58",
           "level": "INFO",
           "message": "Page 7: 250 products"
         },
         {
-          "time": "16:18:19",
+          "time": "07:22:01",
           "level": "INFO",
           "message": "Page 8: 250 products"
         },
         {
-          "time": "16:18:23",
+          "time": "07:22:05",
           "level": "INFO",
           "message": "Page 9: 250 products"
         },
         {
-          "time": "16:18:26",
+          "time": "07:22:08",
           "level": "INFO",
           "message": "Page 10: 250 products"
         },
         {
-          "time": "16:18:30",
+          "time": "07:22:11",
           "level": "INFO",
           "message": "Page 11: 250 products"
         },
         {
-          "time": "16:18:33",
+          "time": "07:22:15",
           "level": "INFO",
           "message": "Page 12: 250 products"
         },
         {
-          "time": "16:18:37",
+          "time": "07:22:18",
           "level": "INFO",
           "message": "Page 13: 250 products"
         },
         {
-          "time": "16:18:40",
+          "time": "07:22:22",
           "level": "INFO",
           "message": "Page 14: 250 products"
         },
         {
-          "time": "16:18:44",
+          "time": "07:22:25",
           "level": "INFO",
           "message": "Page 15: 250 products"
         },
         {
-          "time": "16:18:47",
+          "time": "07:22:29",
           "level": "INFO",
           "message": "Page 16: 250 products"
         },
         {
-          "time": "16:18:51",
+          "time": "07:22:32",
           "level": "INFO",
           "message": "Page 17: 250 products"
         },
         {
-          "time": "16:18:54",
+          "time": "07:22:35",
           "level": "INFO",
           "message": "Page 18: 250 products"
         },
         {
-          "time": "16:18:58",
+          "time": "07:22:39",
           "level": "INFO",
           "message": "Page 19: 250 products"
         },
         {
-          "time": "16:19:01",
+          "time": "07:22:42",
           "level": "INFO",
           "message": "Page 20: 250 products"
         },
         {
-          "time": "16:19:05",
+          "time": "07:22:46",
           "level": "INFO",
           "message": "Page 21: 250 products"
         },
         {
-          "time": "16:19:08",
+          "time": "07:22:49",
           "level": "INFO",
           "message": "Page 22: 250 products"
         },
         {
-          "time": "16:19:12",
+          "time": "07:22:52",
           "level": "INFO",
           "message": "Page 23: 250 products"
         },
         {
-          "time": "16:19:15",
+          "time": "07:22:56",
           "level": "INFO",
           "message": "Page 24: 250 products"
         },
         {
-          "time": "16:19:19",
+          "time": "07:22:59",
           "level": "INFO",
           "message": "Page 25: 250 products"
         },
         {
-          "time": "16:19:22",
+          "time": "07:23:03",
           "level": "INFO",
           "message": "Page 26: 250 products"
         },
         {
-          "time": "16:19:26",
+          "time": "07:23:06",
           "level": "INFO",
           "message": "Page 27: 250 products"
         },
         {
-          "time": "16:19:29",
+          "time": "07:23:09",
           "level": "INFO",
           "message": "Page 28: 250 products"
         },
         {
-          "time": "16:19:32",
+          "time": "07:23:13",
           "level": "INFO",
-          "message": "Page 29: 25 products"
+          "message": "Page 29: 27 products"
         },
         {
-          "time": "16:19:35",
+          "time": "07:23:16",
           "level": "INFO",
-          "message": "Done: 7025 products fetched"
+          "message": "Done: 7027 products fetched"
         }
       ]
     },
@@ -33195,13 +33213,13 @@
       "name": "Gel Ball Undercover",
       "url": "https://www.gelballundercover.com.au",
       "platform": "shopify",
-      "fetched": 817,
+      "fetched": 816,
       "filtered": 8,
-      "final": 1551,
-      "inStock": 1121,
-      "outOfStock": 430,
+      "final": 1550,
+      "inStock": 1119,
+      "outOfStock": 431,
       "error": null,
-      "duration": 13.89,
+      "duration": 13.33,
       "filteredProducts": [
         {
           "title": "Fidget Anti-Anxiety Karambit Toy",
@@ -33254,34 +33272,34 @@
       ],
       "logs": [
         {
-          "time": "16:19:36",
+          "time": "07:23:16",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:19:37",
+          "time": "07:23:17",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "16:19:40",
+          "time": "07:23:20",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "16:19:44",
+          "time": "07:23:23",
           "level": "INFO",
           "message": "Page 3: 250 products"
         },
         {
-          "time": "16:19:47",
+          "time": "07:23:27",
           "level": "INFO",
-          "message": "Page 4: 67 products"
+          "message": "Page 4: 66 products"
         },
         {
-          "time": "16:19:50",
+          "time": "07:23:30",
           "level": "INFO",
-          "message": "Done: 817 products fetched"
+          "message": "Done: 816 products fetched"
         }
       ]
     },
@@ -33289,13 +33307,13 @@
       "name": "Tactical Edge Hobbies",
       "url": "https://tacticaledge.com.au",
       "platform": "shopify",
-      "fetched": 1228,
+      "fetched": 1229,
       "filtered": 101,
-      "final": 1369,
-      "inStock": 1006,
+      "final": 1370,
+      "inStock": 1007,
       "outOfStock": 363,
       "error": null,
-      "duration": 17.86,
+      "duration": 18.02,
       "filteredProducts": [
         {
           "title": "Ex Demo - Baseball Bat Flashlight",
@@ -33906,39 +33924,39 @@
       ],
       "logs": [
         {
-          "time": "16:19:50",
+          "time": "07:23:30",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:19:51",
+          "time": "07:23:31",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "16:19:55",
+          "time": "07:23:34",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "16:19:58",
+          "time": "07:23:38",
           "level": "INFO",
           "message": "Page 3: 250 products"
         },
         {
-          "time": "16:20:02",
+          "time": "07:23:41",
           "level": "INFO",
           "message": "Page 4: 250 products"
         },
         {
-          "time": "16:20:05",
+          "time": "07:23:45",
           "level": "INFO",
-          "message": "Page 5: 228 products"
+          "message": "Page 5: 229 products"
         },
         {
-          "time": "16:20:08",
+          "time": "07:23:48",
           "level": "INFO",
-          "message": "Done: 1228 products fetched"
+          "message": "Done: 1229 products fetched"
         }
       ]
     },
@@ -33946,13 +33964,13 @@
       "name": "WAT Int",
       "url": "https://watint.com.au",
       "platform": "shopify",
-      "fetched": 1000,
+      "fetched": 1002,
       "filtered": 11,
-      "final": 1318,
-      "inStock": 806,
+      "final": 1322,
+      "inStock": 810,
       "outOfStock": 512,
       "error": null,
-      "duration": 15.16,
+      "duration": 17.92,
       "filteredProducts": [
         {
           "title": "OPTAC Gel Ball Sorter Set Gen5 (Fit Coca Cola and Pepsi Bottle)",
@@ -34017,34 +34035,39 @@
       ],
       "logs": [
         {
-          "time": "16:20:09",
+          "time": "07:23:48",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:20:10",
+          "time": "07:23:49",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "16:20:13",
+          "time": "07:23:52",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "16:20:17",
+          "time": "07:23:56",
           "level": "INFO",
           "message": "Page 3: 250 products"
         },
         {
-          "time": "16:20:20",
+          "time": "07:24:00",
           "level": "INFO",
           "message": "Page 4: 250 products"
         },
         {
-          "time": "16:20:24",
+          "time": "07:24:03",
           "level": "INFO",
-          "message": "Done: 1000 products fetched"
+          "message": "Page 5: 2 products"
+        },
+        {
+          "time": "07:24:06",
+          "level": "INFO",
+          "message": "Done: 1002 products fetched"
         }
       ]
     },
@@ -34058,7 +34081,7 @@
       "inStock": 440,
       "outOfStock": 68,
       "error": null,
-      "duration": 7.02,
+      "duration": 6.88,
       "filteredProducts": [
         {
           "title": "E&L \u00d7 Jianshe QBZ191 Building Block Display Model \u2013 Mecha Colour \u2013 1317+ Pieces",
@@ -34087,22 +34110,22 @@
       ],
       "logs": [
         {
-          "time": "16:20:24",
+          "time": "07:24:06",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:20:25",
+          "time": "07:24:07",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "16:20:28",
+          "time": "07:24:10",
           "level": "INFO",
           "message": "Page 2: 114 products"
         },
         {
-          "time": "16:20:31",
+          "time": "07:24:13",
           "level": "INFO",
           "message": "Done: 364 products fetched"
         }
@@ -34118,46 +34141,46 @@
       "inStock": 0,
       "outOfStock": 0,
       "error": "404 Client Error: Not Found for url: https://armouredheaven.com.au/products.json?limit=250&page=1",
-      "duration": 30.16,
+      "duration": 30.98,
       "filteredProducts": [],
       "logs": [
         {
-          "time": "16:20:31",
+          "time": "07:24:13",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:20:32",
+          "time": "07:24:14",
           "level": "WARNING",
           "message": "Page 1 failed (attempt 1), retrying in 5s..."
         },
         {
-          "time": "16:20:38",
+          "time": "07:24:20",
           "level": "WARNING",
           "message": "Page 1 failed (attempt 2), retrying in 5s..."
         },
         {
-          "time": "16:20:44",
+          "time": "07:24:26",
           "level": "WARNING",
           "message": "Page 1 failed (attempt 3), retrying in 5s..."
         },
         {
-          "time": "16:20:50",
+          "time": "07:24:32",
           "level": "WARNING",
           "message": "Page 1 failed (attempt 4), retrying in 5s..."
         },
         {
-          "time": "16:20:55",
+          "time": "07:24:38",
           "level": "WARNING",
           "message": "Page 1 failed (attempt 5), retrying in 5s..."
         },
         {
-          "time": "16:21:01",
+          "time": "07:24:44",
           "level": "ERROR",
           "message": "Page 1 failed after 6 attempts: 404 Client Error: Not Found for url: https://armouredheaven.com.au/products.json?limit=250&page=1"
         },
         {
-          "time": "16:21:01",
+          "time": "07:24:44",
           "level": "INFO",
           "message": "Done: 0 products fetched"
         }
@@ -34173,7 +34196,7 @@
       "inStock": 570,
       "outOfStock": 28,
       "error": null,
-      "duration": 11.72,
+      "duration": 11.36,
       "filteredProducts": [
         {
           "title": "Tactical Shirt - Long Sleeve SWAT Military Combat Style - Tan and CP Camouflage",
@@ -34652,27 +34675,27 @@
       ],
       "logs": [
         {
-          "time": "16:21:01",
+          "time": "07:24:44",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:21:02",
+          "time": "07:24:45",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "16:21:06",
+          "time": "07:24:49",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "16:21:10",
+          "time": "07:24:52",
           "level": "INFO",
           "message": "Page 3: 85 products"
         },
         {
-          "time": "16:21:13",
+          "time": "07:24:56",
           "level": "INFO",
           "message": "Done: 585 products fetched"
         }
@@ -34688,7 +34711,7 @@
       "inStock": 434,
       "outOfStock": 266,
       "error": null,
-      "duration": 11.45,
+      "duration": 11.42,
       "filteredProducts": [
         {
           "title": "Water Bottle & Holder w/belt attachment",
@@ -34825,27 +34848,27 @@
       ],
       "logs": [
         {
-          "time": "16:21:13",
+          "time": "07:24:56",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:21:14",
+          "time": "07:24:57",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "16:21:18",
+          "time": "07:25:01",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "16:21:22",
+          "time": "07:25:04",
           "level": "INFO",
           "message": "Page 3: 164 products"
         },
         {
-          "time": "16:21:25",
+          "time": "07:25:07",
           "level": "INFO",
           "message": "Done: 664 products fetched"
         }
@@ -34861,7 +34884,7 @@
       "inStock": 437,
       "outOfStock": 752,
       "error": null,
-      "duration": 15.36,
+      "duration": 14.61,
       "filteredProducts": [
         {
           "title": "Whoop Ass Velcro PVC Patch - Gel Blaster Parts & Accessories For Sale",
@@ -34938,32 +34961,32 @@
       ],
       "logs": [
         {
-          "time": "16:21:25",
+          "time": "07:25:07",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:21:26",
+          "time": "07:25:08",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "16:21:30",
+          "time": "07:25:12",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "16:21:34",
+          "time": "07:25:16",
           "level": "INFO",
           "message": "Page 3: 250 products"
         },
         {
-          "time": "16:21:37",
+          "time": "07:25:19",
           "level": "INFO",
           "message": "Page 4: 50 products"
         },
         {
-          "time": "16:21:40",
+          "time": "07:25:22",
           "level": "INFO",
           "message": "Done: 800 products fetched"
         }
@@ -34979,7 +35002,7 @@
       "inStock": 346,
       "outOfStock": 567,
       "error": null,
-      "duration": 10.94,
+      "duration": 10.61,
       "filteredProducts": [
         {
           "title": "NSL Nations Cup 2025 Trading Card Booster",
@@ -35074,27 +35097,27 @@
       ],
       "logs": [
         {
-          "time": "16:21:41",
+          "time": "07:25:22",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:21:41",
+          "time": "07:25:23",
           "level": "INFO",
           "message": "Page 1: 250 products"
         },
         {
-          "time": "16:21:45",
+          "time": "07:25:27",
           "level": "INFO",
           "message": "Page 2: 250 products"
         },
         {
-          "time": "16:21:48",
+          "time": "07:25:30",
           "level": "INFO",
           "message": "Page 3: 60 products"
         },
         {
-          "time": "16:21:52",
+          "time": "07:25:33",
           "level": "INFO",
           "message": "Done: 560 products fetched"
         }
@@ -35110,7 +35133,7 @@
       "inStock": 311,
       "outOfStock": 90,
       "error": null,
-      "duration": 23.77,
+      "duration": 23.05,
       "filteredProducts": [
         {
           "title": "Patch - Urban Gelball",
@@ -35355,47 +35378,47 @@
       ],
       "logs": [
         {
-          "time": "16:21:52",
+          "time": "07:25:33",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:21:52",
+          "time": "07:25:34",
           "level": "INFO",
           "message": "Offset 0: 92 products"
         },
         {
-          "time": "16:21:56",
+          "time": "07:25:37",
           "level": "INFO",
           "message": "Offset 20: 72 products"
         },
         {
-          "time": "16:21:59",
+          "time": "07:25:40",
           "level": "INFO",
           "message": "Offset 40: 63 products"
         },
         {
-          "time": "16:22:02",
+          "time": "07:25:43",
           "level": "INFO",
           "message": "Offset 60: 57 products"
         },
         {
-          "time": "16:22:06",
+          "time": "07:25:46",
           "level": "INFO",
           "message": "Offset 80: 44 products"
         },
         {
-          "time": "16:22:09",
+          "time": "07:25:50",
           "level": "INFO",
           "message": "Offset 100: 26 products"
         },
         {
-          "time": "16:22:12",
+          "time": "07:25:53",
           "level": "INFO",
           "message": "Offset 120: 7 products"
         },
         {
-          "time": "16:22:15",
+          "time": "07:25:56",
           "level": "INFO",
           "message": "Done: 361 products fetched"
         }
@@ -35411,7 +35434,7 @@
       "inStock": 299,
       "outOfStock": 579,
       "error": null,
-      "duration": 28.53,
+      "duration": 28.78,
       "simple": 667,
       "variable": 104,
       "variations": 238,
@@ -35575,82 +35598,82 @@
       ],
       "logs": [
         {
-          "time": "16:21:52",
+          "time": "07:25:33",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:21:53",
+          "time": "07:25:35",
           "level": "INFO",
           "message": "Page 1: 100 products"
         },
         {
-          "time": "16:21:57",
+          "time": "07:25:39",
           "level": "INFO",
           "message": "Page 2: 100 products"
         },
         {
-          "time": "16:22:01",
+          "time": "07:25:43",
           "level": "INFO",
           "message": "Page 3: 100 products"
         },
         {
-          "time": "16:22:05",
+          "time": "07:25:46",
           "level": "INFO",
           "message": "Page 4: 100 products"
         },
         {
-          "time": "16:22:09",
+          "time": "07:25:50",
           "level": "INFO",
           "message": "Page 5: 100 products"
         },
         {
-          "time": "16:22:13",
+          "time": "07:25:54",
           "level": "INFO",
           "message": "Page 6: 100 products"
         },
         {
-          "time": "16:22:17",
+          "time": "07:25:58",
           "level": "INFO",
           "message": "Page 7: 100 products"
         },
         {
-          "time": "16:22:20",
+          "time": "07:26:02",
           "level": "INFO",
           "message": "Page 8: 71 products"
         },
         {
-          "time": "16:22:20",
+          "time": "07:26:02",
           "level": "INFO",
           "message": "Done: 771 products fetched"
         },
         {
-          "time": "16:22:20",
+          "time": "07:26:02",
           "level": "INFO",
           "message": "Found 104 variable products, fetching variations..."
         },
         {
-          "time": "16:22:21",
+          "time": "07:26:03",
           "level": "INFO",
           "message": "Variations page 1: 100 items"
         },
         {
-          "time": "16:22:25",
+          "time": "07:26:07",
           "level": "INFO",
           "message": "Variations page 2: 100 items"
         },
         {
-          "time": "16:22:28",
+          "time": "07:26:10",
           "level": "INFO",
           "message": "Variations page 3: 38 items"
         },
         {
-          "time": "16:22:28",
+          "time": "07:26:10",
           "level": "INFO",
           "message": "Fetched 238 variations, enriched 238"
         },
         {
-          "time": "16:22:28",
+          "time": "07:26:10",
           "level": "INFO",
           "message": "Total: 667 simple + 238 variations = 905"
         }
@@ -35666,7 +35689,7 @@
       "inStock": 1282,
       "outOfStock": 88,
       "error": null,
-      "duration": 65.04,
+      "duration": 65.34,
       "simple": 884,
       "variable": 134,
       "variations": 501,
@@ -35728,112 +35751,112 @@
       ],
       "logs": [
         {
-          "time": "16:21:52",
+          "time": "07:25:33",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:21:57",
+          "time": "07:25:37",
           "level": "INFO",
           "message": "Page 1: 100 products"
         },
         {
-          "time": "16:22:03",
+          "time": "07:25:44",
           "level": "INFO",
           "message": "Page 2: 100 products"
         },
         {
-          "time": "16:22:09",
+          "time": "07:25:50",
           "level": "INFO",
           "message": "Page 3: 100 products"
         },
         {
-          "time": "16:22:15",
+          "time": "07:25:56",
           "level": "INFO",
           "message": "Page 4: 100 products"
         },
         {
-          "time": "16:22:21",
+          "time": "07:26:02",
           "level": "INFO",
           "message": "Page 5: 100 products"
         },
         {
-          "time": "16:22:28",
+          "time": "07:26:09",
           "level": "INFO",
           "message": "Page 6: 100 products"
         },
         {
-          "time": "16:22:34",
+          "time": "07:26:15",
           "level": "INFO",
           "message": "Page 7: 100 products"
         },
         {
-          "time": "16:22:40",
+          "time": "07:26:21",
           "level": "INFO",
           "message": "Page 8: 100 products"
         },
         {
-          "time": "16:22:46",
+          "time": "07:26:28",
           "level": "INFO",
           "message": "Page 9: 100 products"
         },
         {
-          "time": "16:22:52",
+          "time": "07:26:34",
           "level": "INFO",
           "message": "Page 10: 100 products"
         },
         {
-          "time": "16:22:57",
+          "time": "07:26:38",
           "level": "INFO",
           "message": "Page 11: 18 products"
         },
         {
-          "time": "16:22:57",
+          "time": "07:26:38",
           "level": "INFO",
           "message": "Done: 1018 products fetched"
         },
         {
-          "time": "16:22:57",
+          "time": "07:26:38",
           "level": "INFO",
           "message": "Found 134 variable products, fetching variations..."
         },
         {
-          "time": "16:22:59",
+          "time": "07:26:41",
           "level": "INFO",
           "message": "Variations page 1: 100 items"
         },
         {
-          "time": "16:23:06",
+          "time": "07:26:47",
           "level": "INFO",
           "message": "Variations page 2: 100 items"
         },
         {
-          "time": "16:23:12",
+          "time": "07:26:54",
           "level": "INFO",
           "message": "Variations page 3: 100 items"
         },
         {
-          "time": "16:23:17",
+          "time": "07:27:00",
           "level": "INFO",
           "message": "Variations page 4: 100 items"
         },
         {
-          "time": "16:23:23",
+          "time": "07:27:06",
           "level": "INFO",
           "message": "Variations page 5: 100 items"
         },
         {
-          "time": "16:23:28",
+          "time": "07:27:10",
           "level": "INFO",
           "message": "Variations page 6: 1 items"
         },
         {
-          "time": "16:23:28",
+          "time": "07:27:10",
           "level": "INFO",
           "message": "Fetched 501 variations, enriched 501"
         },
         {
-          "time": "16:23:28",
+          "time": "07:27:10",
           "level": "INFO",
           "message": "Total: 884 simple + 501 variations = 1385"
         }
@@ -35849,7 +35872,7 @@
       "inStock": 1119,
       "outOfStock": 313,
       "error": null,
-      "duration": 115.63,
+      "duration": 105.14,
       "simple": 1594,
       "variable": 1,
       "variations": 4,
@@ -36817,112 +36840,112 @@
       ],
       "logs": [
         {
-          "time": "16:21:52",
+          "time": "07:25:33",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:22:06",
+          "time": "07:25:39",
           "level": "INFO",
           "message": "Page 1: 100 products"
         },
         {
-          "time": "16:22:13",
+          "time": "07:25:45",
           "level": "INFO",
           "message": "Page 2: 100 products"
         },
         {
-          "time": "16:22:22",
+          "time": "07:25:52",
           "level": "INFO",
           "message": "Page 3: 100 products"
         },
         {
-          "time": "16:22:28",
+          "time": "07:25:59",
           "level": "INFO",
           "message": "Page 4: 100 products"
         },
         {
-          "time": "16:22:35",
+          "time": "07:26:06",
           "level": "INFO",
           "message": "Page 5: 100 products"
         },
         {
-          "time": "16:22:42",
+          "time": "07:26:13",
           "level": "INFO",
           "message": "Page 6: 100 products"
         },
         {
-          "time": "16:22:49",
+          "time": "07:26:20",
           "level": "INFO",
           "message": "Page 7: 100 products"
         },
         {
-          "time": "16:22:55",
+          "time": "07:26:26",
           "level": "INFO",
           "message": "Page 8: 100 products"
         },
         {
-          "time": "16:23:03",
+          "time": "07:26:33",
           "level": "INFO",
           "message": "Page 9: 100 products"
         },
         {
-          "time": "16:23:09",
+          "time": "07:26:40",
           "level": "INFO",
           "message": "Page 10: 100 products"
         },
         {
-          "time": "16:23:15",
+          "time": "07:26:46",
           "level": "INFO",
           "message": "Page 11: 100 products"
         },
         {
-          "time": "16:23:22",
+          "time": "07:26:53",
           "level": "INFO",
           "message": "Page 12: 100 products"
         },
         {
-          "time": "16:23:28",
+          "time": "07:26:59",
           "level": "INFO",
           "message": "Page 13: 100 products"
         },
         {
-          "time": "16:23:34",
+          "time": "07:27:06",
           "level": "INFO",
           "message": "Page 14: 100 products"
         },
         {
-          "time": "16:23:41",
+          "time": "07:27:12",
           "level": "INFO",
           "message": "Page 15: 100 products"
         },
         {
-          "time": "16:23:47",
+          "time": "07:27:18",
           "level": "INFO",
           "message": "Page 16: 95 products"
         },
         {
-          "time": "16:23:47",
+          "time": "07:27:18",
           "level": "INFO",
           "message": "Done: 1595 products fetched"
         },
         {
-          "time": "16:23:47",
+          "time": "07:27:18",
           "level": "INFO",
           "message": "Found 1 variable products, fetching variations..."
         },
         {
-          "time": "16:23:49",
+          "time": "07:27:20",
           "level": "INFO",
           "message": "Variations page 1: 4 items"
         },
         {
-          "time": "16:23:49",
+          "time": "07:27:20",
           "level": "INFO",
           "message": "Fetched 4 variations, enriched 4"
         },
         {
-          "time": "16:23:49",
+          "time": "07:27:20",
           "level": "INFO",
           "message": "Total: 1594 simple + 4 variations = 1598"
         }
@@ -36932,16 +36955,16 @@
       "name": "X-Force Tactical",
       "url": "https://x-forcetactical.com.au",
       "platform": "woocommerce",
-      "fetched": 3041,
-      "filtered": 373,
-      "final": 3065,
-      "inStock": 1819,
-      "outOfStock": 1246,
+      "fetched": 3042,
+      "filtered": 312,
+      "final": 2687,
+      "inStock": 1646,
+      "outOfStock": 1041,
       "error": null,
-      "duration": 366.79,
-      "simple": 2898,
+      "duration": 595.48,
+      "simple": 2899,
       "variable": 143,
-      "variations": 540,
+      "variations": 100,
       "filteredProducts": [
         {
           "title": "Mortar Jedi Survival &#8211; Children&#8217;s Toy Mortar Game",
@@ -38814,617 +38837,281 @@
           "reason": "category",
           "keyword": "toy",
           "filterCategory": "trading_cards_games"
-        },
-        {
-          "title": "Apex Tracer Sci-Fi Gel Blaster Pistol",
-          "reason": "category",
-          "keyword": "toy",
-          "filterCategory": "trading_cards_games"
-        },
-        {
-          "title": "Apex Tracer Sci-Fi Gel Blaster Pistol",
-          "reason": "category",
-          "keyword": "toy",
-          "filterCategory": "trading_cards_games"
-        },
-        {
-          "title": "Head Kids Cycle &#8211; Helmet Small",
-          "reason": "category",
-          "keyword": "hobby and sport",
-          "filterCategory": "misc"
-        },
-        {
-          "title": "Head Kids Cycle &#8211; Helmet Small",
-          "reason": "category",
-          "keyword": "hobby and sport",
-          "filterCategory": "misc"
-        },
-        {
-          "title": "Head &#8211; Skate Helmet",
-          "reason": "category",
-          "keyword": "hobby and sport",
-          "filterCategory": "misc"
-        },
-        {
-          "title": "Head &#8211; Skate Helmet",
-          "reason": "category",
-          "keyword": "hobby and sport",
-          "filterCategory": "misc"
-        },
-        {
-          "title": "Classic Western Black Leather Gun Belt &#8211; Ornate Cowboy Design",
-          "reason": "title",
-          "keyword": "cowboy design",
-          "filterCategory": "cosplay_costumes"
-        },
-        {
-          "title": "Classic Western Black Leather Gun Belt &#8211; Ornate Cowboy Design",
-          "reason": "title",
-          "keyword": "cowboy design",
-          "filterCategory": "cosplay_costumes"
-        },
-        {
-          "title": "Classic Western Black Leather Gun Belt &#8211; Ornate Cowboy Design",
-          "reason": "title",
-          "keyword": "cowboy design",
-          "filterCategory": "cosplay_costumes"
-        },
-        {
-          "title": "Classic Western Black Leather Gun Belt &#8211; Ornate Cowboy Design",
-          "reason": "title",
-          "keyword": "cowboy design",
-          "filterCategory": "cosplay_costumes"
-        },
-        {
-          "title": "RC Drifting Gel Blaster Tank",
-          "reason": "category",
-          "keyword": "hobby and sport",
-          "filterCategory": "misc"
-        },
-        {
-          "title": "RC Drifting Gel Blaster Tank",
-          "reason": "category",
-          "keyword": "hobby and sport",
-          "filterCategory": "misc"
-        },
-        {
-          "title": "Gift Card",
-          "reason": "title",
-          "keyword": "gift card",
-          "filterCategory": "gift_cards"
-        },
-        {
-          "title": "Gift Card",
-          "reason": "title",
-          "keyword": "gift card",
-          "filterCategory": "gift_cards"
-        },
-        {
-          "title": "EM Cannon STRYKER Conversion Kit for M4 Gel Blaster",
-          "reason": "category",
-          "keyword": "cosplay corner",
-          "filterCategory": "misc"
-        },
-        {
-          "title": "EM Cannon STRYKER Conversion Kit for M4 Gel Blaster",
-          "reason": "category",
-          "keyword": "cosplay corner",
-          "filterCategory": "misc"
-        },
-        {
-          "title": "Classic Western Dark Leather Gun Belt &#8211; Ornate Cowboy Design",
-          "reason": "title",
-          "keyword": "cowboy design",
-          "filterCategory": "cosplay_costumes"
-        },
-        {
-          "title": "Classic Western Dark Leather Gun Belt &#8211; Ornate Cowboy Design",
-          "reason": "title",
-          "keyword": "cowboy design",
-          "filterCategory": "cosplay_costumes"
-        },
-        {
-          "title": "Classic Western Light Leather Gun Belt &#8211; Ornate Cowboy Design",
-          "reason": "title",
-          "keyword": "cowboy design",
-          "filterCategory": "cosplay_costumes"
-        },
-        {
-          "title": "Classic Western Light Leather Gun Belt &#8211; Ornate Cowboy Design",
-          "reason": "title",
-          "keyword": "cowboy design",
-          "filterCategory": "cosplay_costumes"
-        },
-        {
-          "title": "Classic Western Light Leather Gun Belt &#8211; Ornate Cowboy Design",
-          "reason": "title",
-          "keyword": "cowboy design",
-          "filterCategory": "cosplay_costumes"
-        },
-        {
-          "title": "Classic Western Light Leather Gun Belt &#8211; Ornate Cowboy Design",
-          "reason": "title",
-          "keyword": "cowboy design",
-          "filterCategory": "cosplay_costumes"
-        },
-        {
-          "title": "Classic Western Light Leather Gun Belt &#8211; Ornate Cowboy Design",
-          "reason": "title",
-          "keyword": "cowboy design",
-          "filterCategory": "cosplay_costumes"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X3",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X3",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X3",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X3",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X3",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X3",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X3",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X3",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X3",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X3",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X2",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X2",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X2",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X2",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X2",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X2",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X2",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X2",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X2",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X2",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X1",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X1",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X1",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X1",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X1",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X1",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X1",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X1",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X1",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "X-Force Tactical T-Shirt X1",
-          "reason": "title",
-          "keyword": "tactical t-shirt",
-          "filterCategory": "clothing"
-        },
-        {
-          "title": "Arab Style Shemagh Tactical Desert Scarf",
-          "reason": "category",
-          "keyword": "clothing",
-          "filterCategory": "apparel_merch"
-        },
-        {
-          "title": "Arab Style Shemagh Tactical Desert Scarf",
-          "reason": "category",
-          "keyword": "clothing",
-          "filterCategory": "apparel_merch"
-        },
-        {
-          "title": "Arab Style Shemagh Tactical Desert Scarf",
-          "reason": "category",
-          "keyword": "clothing",
-          "filterCategory": "apparel_merch"
-        },
-        {
-          "title": "EM Cannon STRYKER Conversion Kit for M4 Gel Blaster",
-          "reason": "category",
-          "keyword": "cosplay corner",
-          "filterCategory": "misc"
-        },
-        {
-          "title": "Tech Labour Charges",
-          "reason": "title",
-          "keyword": "labour charge",
-          "filterCategory": "services_fees"
-        },
-        {
-          "title": "Tech Labour Charges",
-          "reason": "title",
-          "keyword": "labour charge",
-          "filterCategory": "services_fees"
-        },
-        {
-          "title": "LH Vector Gen.2 Metal Sticker Set",
-          "reason": "category",
-          "keyword": "sticker",
-          "filterCategory": "apparel_merch"
-        },
-        {
-          "title": "LH Vector Gen.2 Metal Sticker Set",
-          "reason": "category",
-          "keyword": "sticker",
-          "filterCategory": "apparel_merch"
         }
       ],
       "logs": [
         {
-          "time": "16:21:52",
+          "time": "07:25:33",
           "level": "INFO",
           "message": "Fetching..."
         },
         {
-          "time": "16:22:02",
+          "time": "07:25:43",
           "level": "INFO",
           "message": "Page 1: 100 products"
         },
         {
-          "time": "16:22:14",
+          "time": "07:25:57",
           "level": "INFO",
           "message": "Page 2: 100 products"
         },
         {
-          "time": "16:22:24",
-          "level": "WARNING",
-          "message": "Page 3 failed (attempt 1), retrying in 5s..."
-        },
-        {
-          "time": "16:22:37",
+          "time": "07:26:12",
           "level": "INFO",
           "message": "Page 3: 100 products"
         },
         {
-          "time": "16:22:48",
+          "time": "07:26:25",
           "level": "INFO",
           "message": "Page 4: 100 products"
         },
         {
-          "time": "16:23:00",
+          "time": "07:26:39",
           "level": "INFO",
           "message": "Page 5: 100 products"
         },
         {
-          "time": "16:23:13",
+          "time": "07:26:52",
           "level": "INFO",
           "message": "Page 6: 100 products"
         },
         {
-          "time": "16:23:28",
+          "time": "07:27:07",
           "level": "INFO",
           "message": "Page 7: 100 products"
         },
         {
-          "time": "16:23:39",
+          "time": "07:27:19",
           "level": "INFO",
           "message": "Page 8: 100 products"
         },
         {
-          "time": "16:23:50",
+          "time": "07:27:34",
           "level": "INFO",
           "message": "Page 9: 100 products"
         },
         {
-          "time": "16:24:01",
+          "time": "07:27:48",
           "level": "INFO",
           "message": "Page 10: 100 products"
         },
         {
-          "time": "16:24:10",
+          "time": "07:27:58",
           "level": "INFO",
           "message": "Page 11: 100 products"
         },
         {
-          "time": "16:24:23",
+          "time": "07:28:08",
           "level": "INFO",
           "message": "Page 12: 100 products"
         },
         {
-          "time": "16:24:36",
+          "time": "07:28:19",
           "level": "INFO",
           "message": "Page 13: 100 products"
         },
         {
-          "time": "16:24:44",
+          "time": "07:28:36",
           "level": "INFO",
           "message": "Page 14: 100 products"
         },
         {
-          "time": "16:24:57",
+          "time": "07:28:46",
           "level": "INFO",
           "message": "Page 15: 100 products"
         },
         {
-          "time": "16:25:10",
+          "time": "07:28:59",
           "level": "INFO",
           "message": "Page 16: 100 products"
         },
         {
-          "time": "16:25:21",
+          "time": "07:29:08",
+          "level": "WARNING",
+          "message": "Page 17 failed (attempt 1), retrying in 5s..."
+        },
+        {
+          "time": "07:29:43",
+          "level": "WARNING",
+          "message": "Page 17 failed (attempt 2), retrying in 5s..."
+        },
+        {
+          "time": "07:29:57",
           "level": "INFO",
           "message": "Page 17: 100 products"
         },
         {
-          "time": "16:25:30",
+          "time": "07:30:07",
+          "level": "WARNING",
+          "message": "Page 18 failed (attempt 1), retrying in 5s..."
+        },
+        {
+          "time": "07:30:42",
+          "level": "WARNING",
+          "message": "Page 18 failed (attempt 2), retrying in 5s..."
+        },
+        {
+          "time": "07:30:52",
           "level": "INFO",
           "message": "Page 18: 100 products"
         },
         {
-          "time": "16:25:43",
+          "time": "07:31:01",
           "level": "INFO",
           "message": "Page 19: 100 products"
         },
         {
-          "time": "16:25:52",
+          "time": "07:31:11",
+          "level": "WARNING",
+          "message": "Page 20 failed (attempt 1), retrying in 5s..."
+        },
+        {
+          "time": "07:31:35",
           "level": "INFO",
           "message": "Page 20: 100 products"
         },
         {
-          "time": "16:26:01",
+          "time": "07:31:45",
+          "level": "WARNING",
+          "message": "Page 21 failed (attempt 1), retrying in 5s..."
+        },
+        {
+          "time": "07:31:58",
           "level": "INFO",
           "message": "Page 21: 100 products"
         },
         {
-          "time": "16:26:09",
+          "time": "07:32:08",
           "level": "INFO",
           "message": "Page 22: 100 products"
         },
         {
-          "time": "16:26:18",
+          "time": "07:32:18",
+          "level": "WARNING",
+          "message": "Page 23 failed (attempt 1), retrying in 5s..."
+        },
+        {
+          "time": "07:32:30",
+          "level": "WARNING",
+          "message": "Page 23 failed (attempt 2), retrying in 5s..."
+        },
+        {
+          "time": "07:32:42",
+          "level": "WARNING",
+          "message": "Page 23 failed (attempt 3), retrying in 5s..."
+        },
+        {
+          "time": "07:33:17",
+          "level": "WARNING",
+          "message": "Page 23 failed (attempt 4), retrying in 5s..."
+        },
+        {
+          "time": "07:33:28",
           "level": "INFO",
           "message": "Page 23: 100 products"
         },
         {
-          "time": "16:26:25",
+          "time": "07:33:38",
+          "level": "WARNING",
+          "message": "Page 24 failed (attempt 1), retrying in 5s..."
+        },
+        {
+          "time": "07:33:51",
           "level": "INFO",
           "message": "Page 24: 100 products"
         },
         {
-          "time": "16:26:35",
+          "time": "07:34:01",
           "level": "WARNING",
           "message": "Page 25 failed (attempt 1), retrying in 5s..."
         },
         {
-          "time": "16:26:47",
+          "time": "07:34:13",
+          "level": "WARNING",
+          "message": "Page 25 failed (attempt 2), retrying in 5s..."
+        },
+        {
+          "time": "07:34:22",
           "level": "INFO",
           "message": "Page 25: 100 products"
         },
         {
-          "time": "16:26:58",
+          "time": "07:34:32",
           "level": "INFO",
           "message": "Page 26: 100 products"
         },
         {
-          "time": "16:27:10",
+          "time": "07:34:43",
           "level": "INFO",
           "message": "Page 27: 100 products"
         },
         {
-          "time": "16:27:19",
+          "time": "07:34:57",
           "level": "INFO",
           "message": "Page 28: 100 products"
         },
         {
-          "time": "16:27:28",
+          "time": "07:35:07",
           "level": "INFO",
           "message": "Page 29: 100 products"
         },
         {
-          "time": "16:27:38",
-          "level": "WARNING",
-          "message": "Page 30 failed (attempt 1), retrying in 5s..."
-        },
-        {
-          "time": "16:27:49",
+          "time": "07:35:20",
           "level": "INFO",
           "message": "Page 30: 100 products"
         },
         {
-          "time": "16:27:58",
+          "time": "07:35:29",
           "level": "INFO",
-          "message": "Page 31: 41 products"
+          "message": "Page 31: 42 products"
         },
         {
-          "time": "16:27:58",
+          "time": "07:35:29",
           "level": "INFO",
-          "message": "Done: 3041 products fetched"
+          "message": "Done: 3042 products fetched"
         },
         {
-          "time": "16:27:58",
+          "time": "07:35:29",
           "level": "INFO",
           "message": "Found 143 variable products, fetching variations..."
         },
         {
-          "time": "16:28:06",
+          "time": "07:35:36",
           "level": "INFO",
           "message": "Variations page 1: 100 items"
         },
         {
-          "time": "16:28:20",
-          "level": "INFO",
-          "message": "Variations page 2: 100 items"
+          "time": "07:35:46",
+          "level": "ERROR",
+          "message": "Failed to fetch variations page 2: 503 Server Error: Service Unavailable for url: https://x-forcetactical.com.au/wp-json/wc/store/v1/products?type=variation&per_page=100&page=2"
         },
         {
-          "time": "16:28:30",
+          "time": "07:35:46",
           "level": "INFO",
-          "message": "Variations page 3: 100 items"
+          "message": "Fetched 100 variations, enriched 98"
         },
         {
-          "time": "16:28:40",
+          "time": "07:35:46",
           "level": "INFO",
-          "message": "Variations page 4: 100 items"
-        },
-        {
-          "time": "16:28:52",
-          "level": "INFO",
-          "message": "Variations page 5: 100 items"
-        },
-        {
-          "time": "16:28:58",
-          "level": "INFO",
-          "message": "Variations page 6: 40 items"
-        },
-        {
-          "time": "16:28:58",
-          "level": "INFO",
-          "message": "Fetched 540 variations, enriched 536"
-        },
-        {
-          "time": "16:28:58",
-          "level": "INFO",
-          "message": "Total: 2898 simple + 540 variations = 3438"
+          "message": "Total: 2899 simple + 100 variations = 2999"
         }
       ]
     }
   ],
   "totals": {
-    "rawProducts": 19829,
-    "afterFilter": 17684,
-    "uniqueItems": 17390,
-    "productGroups": 16133,
-    "skuMatched": 9433,
-    "titleMatched": 6700,
-    "multiVendor": 1091,
-    "inStock": 10547,
-    "outOfStock": 5586
+    "rawProducts": 19834,
+    "afterFilter": 17310,
+    "uniqueItems": 17016,
+    "productGroups": 15779,
+    "skuMatched": 9095,
+    "titleMatched": 6684,
+    "multiVendor": 1074,
+    "inStock": 10377,
+    "outOfStock": 5402
   },
   "tracking": {
-    "new": 0,
-    "changed": 65,
-    "unchanged": 17325
+    "new": 8,
+    "changed": 875,
+    "unchanged": 16133
   }
 }
